@@ -1,8 +1,8 @@
-# 아미콤 · 스터디 투자실
+# 아미콤 스터디 투자실 · 모의투자와 매매 일지
 
 주문을 넣을 때의 판단과 결과를 나란히 놓고 복기하는 국내 주식·ETF 모의투자 웹앱입니다. 관리자가 가상 투자금을 지급하면 회원은 종목을 조사하고, 주문에 매매 이유를 남기고, 나중에 투자 일지에서 처음 세운 계획을 다시 읽을 수 있습니다.
 
-**[모의투자 앱](https://github.com/gksmfahd78/AmicomInvest/commit/ef217dd4865c2d58cd97688754c546d3669c8af6)에서 출발해 [기업 분석과 8주 수업 자료](https://github.com/gksmfahd78/AmicomInvest/commit/25645a6e9f0ed980db552408aa2357e13ae2dd41)까지 확장했습니다.** 기본 모드는 합성 시세를 사용합니다. 한국투자증권(KIS) 시세를 연결해도 실제 주문은 전송하지 않습니다.
+**[모의투자 앱](https://github.com/gksmfahd78/amicom-paper-trading/commit/ef217dd4865c2d58cd97688754c546d3669c8af6)에서 출발해 [기업 분석과 8주 수업 자료](https://github.com/gksmfahd78/amicom-paper-trading/commit/25645a6e9f0ed980db552408aa2357e13ae2dd41)까지 확장했습니다.** 기본 모드는 합성 시세를 사용합니다. 한국투자증권(KIS) 시세를 연결해도 실제 주문은 전송하지 않습니다.
 
 [데모 실행](#데모-실행) · [테스트](#테스트) · [시세 연결](#시세-연결) · [기능별 상세 안내](#기능별-상세-안내)
 
